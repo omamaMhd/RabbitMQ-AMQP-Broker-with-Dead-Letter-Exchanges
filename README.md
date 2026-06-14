@@ -1,6 +1,6 @@
 # 🐇 RabbitMQ AMQP Broker with Dead-Letter Exchanges (DLX)
 
-> Laravel + PHP + RabbitMQ — نظام توزيع رسائل متقدم مع معالجة الرسائل الفاسدة تلقائياً
+> Laravel 11 + PHP + RabbitMQ — نظام توزيع رسائل متقدم مع معالجة الرسائل الفاسدة تلقائياً
 
 ---
 
@@ -14,10 +14,10 @@
 
 | التقنية | الإصدار | الدور |
 |---|---|---|
-| PHP | 8.x | لغة البرمجة الرئيسية |
+| PHP | 8.2+ | لغة البرمجة الرئيسية |
 | Laravel | 11.x | الـ Framework |
 | RabbitMQ | 3.13.7 | الـ Message Broker |
-| php-amqplib | ^3.x | مكتبة AMQP لـ PHP |
+| php-amqplib | ^2.12 | مكتبة AMQP لـ PHP |
 | Docker | latest | تشغيل RabbitMQ في Container |
 | Erlang | 26.x | بيئة تشغيل RabbitMQ |
 
@@ -73,9 +73,9 @@ routes/
 
 ## ⚙️ المتطلبات
 
-- PHP >= 8.1
+- PHP >= 8.2
 - Composer
-- Docker Desktop (لتشغيل RabbitMQ)
+- Docker Desktop (لتشغيل حاوية RabbitMQ)
 - Laravel 11+
 
 ---
