@@ -15,7 +15,7 @@
 | التقنية | الإصدار | الدور |
 |---|---|---|
 | PHP | 8.x | لغة البرمجة الرئيسية |
-| Laravel | 10.x | الـ Framework |
+| Laravel | 11.x | الـ Framework |
 | RabbitMQ | 3.13.7 | الـ Message Broker |
 | php-amqplib | ^3.x | مكتبة AMQP لـ PHP |
 | Docker | latest | تشغيل RabbitMQ في Container |
@@ -76,7 +76,7 @@ routes/
 - PHP >= 8.1
 - Composer
 - Docker Desktop (لتشغيل RabbitMQ)
-- Laravel 10+
+- Laravel 11+
 
 ---
 
@@ -212,29 +212,5 @@ Exchange خاص يستقبل الرسائل الفاسدة أو المرفوضة
 | `main_orders_queue` | Classic + DLX | الطابور الرئيسي لاستقبال الأوردرات |
 | `dead_letter_queue` | Classic | تجميع الرسائل الفاسدة |
 
----
-
-## 🐳 أوامر Docker المفيدة
-
-```bash
-# تشغيل الكونتينر
-docker start rabbitmq
-
-# إيقاف الكونتينر
-docker stop rabbitmq
-
-# حذف الكونتينر بالكامل
-docker rm -f rabbitmq
-
-# مشاهدة اللوقات
-docker logs rabbitmq
-```
 
 ---
-
-## 📚 المصادر
-
-- [RabbitMQ Official Docs](https://www.rabbitmq.com/documentation.html)
-- [php-amqplib GitHub](https://github.com/php-amqplib/php-amqplib)
-- [AMQP 0-9-1 Protocol](https://www.rabbitmq.com/amqp-0-9-1-reference.html)
-- [Dead Letter Exchanges](https://www.rabbitmq.com/dlx.html)
