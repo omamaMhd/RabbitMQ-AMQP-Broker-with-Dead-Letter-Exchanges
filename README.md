@@ -85,7 +85,7 @@ routes/
 ### الخطوة 1 — تثبيت المشروع
 
 ```bash
-git clone <repo-url>
+git clone <https://github.com/omamaMhd/RabbitMQ-AMQP-Broker-with-Dead-Letter-Exchanges>
 cd RabbitMQ
 composer install
 cp .env.example .env
